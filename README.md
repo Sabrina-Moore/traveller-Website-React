@@ -1,16 +1,36 @@
-# React + Vite
+# Traveller TTRPG Resources
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 📚 Table of Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Overview](#Overview)
+- [To Do List](#To)
+- [Notes](#Notes)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### <p align="center">Resources for a homebrew Traveller TTRPG.</p>
+
+
+This is intended to be a future resource for a Traveller Table-top Roleplaying Game homebrew that I am designing to be set in this solar system. Since there will be fictional colonies and space stations in the system, I want to be able to catalog the different locations and features. 
+
+---
+## Features
+
+Converted the original JavaScript, HTML and CSS styling to React using Material UI components for styling. Also translated the original C++ calculator code for JavaScript for easy integration. 
+
+## Tech Stack
+
+
+
+
+## To Do List:
+- Link card containers to hidden pages for more information about the location as a setting (including NPC's and environment related missions/events)
+- Add page on homebrew setting
+
+
+

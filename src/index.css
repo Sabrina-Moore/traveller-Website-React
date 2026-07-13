@@ -1,111 +1,131 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
+  --bg-deep-space: #0b0c10;      /* Pitch black background */
+  --bg-card: #1f2833;            /* Dark radar console grey */
+  --text-primary: #c5a880;       /* Vintage Apollo gold/parchment */
+  --text-secondary: #95a5a6;     /* Technical instrumentation grey */
+  --neon-cyan: #45f3ff;          /* Status indicator cyan */
+  --neon-amber: #ffaa00;         /* Caution/Warning amber */
+  --border-color: #394454;       /* Subtle metallic panel seams */
 }
 
 body {
+  background-color: var(--bg-deep-space);
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
   margin: 0;
+  padding: 20px;
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
+/* Container matching a rigid mission control screen */
+.dashboard-container {
+  max-width: 1200px;
   margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+  padding: 20px;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+/* Tactical Search Input */
+#search {
+  width: 100%;
+  max-width: 400px;
+  background-color: #11141a;
+  border: 1px solid var(--neon-cyan);
+  color: #ffffff;
+  padding: 10px 15px;
+  font-family: 'Chivo Mono', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  outline: none;
+  box-shadow: 0 0 10px rgba(69, 243, 255, 0.2);
+  margin-bottom: 20px;
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
+#search:focus {
+  border-color: var(--neon-amber);
+  box-shadow: 0 0 15px rgba(255, 170, 0, 0.4);
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
+/* NASA Mission Control Link Button */
+button {
+  background-color: transparent;
+  border: 1px solid var(--text-primary);
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 10px 20px;
+  margin-left: 15px;
+  cursor: pointer;
+  letter-spacing: 1.5px;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-deep-space);
+}
+
+/* Card layout grid */
+#card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Space Flight Instrument Cards */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
   border-radius: 4px;
-  color: var(--text-h);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+/* Add a glowing neon strip on top to differentiate type */
+.planet-card {
+  border-top: 3px solid var(--neon-cyan);
+}
+
+.moon-card {
+  border-top: 3px solid var(--neon-amber);
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+/* Circular CRT-like Telemetry Display for Images */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+  filter: grayscale(30%) contrast(110%);
+  margin-bottom: 15px;
+}
+
+/* Key-Value Telemetry Text Layout */
+.card p {
+  font-family: 'Chivo Mono', monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between; /* Mimics clean telemetry column alignment */
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+  padding-bottom: 4px;
+}
+
+/* Highlighted raw numeric data values */
+.card p span {
+  color: #ffffff;
+  font-weight: 500;
 }
