@@ -2,12 +2,13 @@
 
 ---
 
-## 📚 Table of Contents
+## Table of Contents
 
 - [Overview](#Overview)
-- [To Do List](#To)
-- [Notes](#Notes)
-
+- [Features](#Features)
+- [Tech Stack](#Tech-Stack)
+- [Getting Started](#Getting-Started)
+- [Contributions](#Contributions)
 
 ---
 
@@ -21,6 +22,7 @@ This is intended to be a future resource for a Traveller Table-top Roleplaying G
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 ---
+
 ## Features
 
 Converted the original JavaScript, HTML and CSS styling to React using Material UI components for styling. Also translated the original C++ calculator code for JavaScript for easy integration. 
