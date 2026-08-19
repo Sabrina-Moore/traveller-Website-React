@@ -32,7 +32,11 @@ Converted the original JavaScript, HTML and CSS styling to React using Material 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Tech Stack
-
+- React
+- Vite
+- HTML
+- CSS
+- Material UI
 
 
 
@@ -40,7 +44,7 @@ Converted the original JavaScript, HTML and CSS styling to React using Material 
 
 ## Work in Progress
 - Link card containers to hidden pages for more information about the location as a setting (including NPC's and environment related missions/events)
-- Add page on homebrew setting
+- Add page on overview homebrew setting
 
 
 
